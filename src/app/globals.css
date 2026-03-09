@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fff5f7;
+  --foreground: #4a2c35;
+  --pink-soft: #f9c8d4;
+  --pink-medium: #e8a0b0;
+  --pink-dark: #c4687a;
+  --cream: #fff9fb;
+  --font-heading: var(--font-playfair);
+  --font-body: var(--font-lato);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-pink-soft: var(--pink-soft);
+  --color-pink-medium: var(--pink-medium);
+  --color-pink-dark: var(--pink-dark);
+  --color-cream: var(--cream);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Always show scrollbar so it never pops in and shifts layout/fixed elements */
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-lato), sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-playfair), serif;
+}
